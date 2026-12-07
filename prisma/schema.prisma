@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  // Uses SQLite for zero-config local development and deterministic CI/Vitest runs.
+  // Production deployments can switch provider to "postgresql" with DATABASE_URL.
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// Platform-wide configuration key/value entries (e.g., default commission rate, feature flags).
+/// Full domain models (Users, RBAC, Therapists, Services, Proposals, Bookings, Payments, Ledger,
+/// Consultations, Reviews, Safety Incidents, Audit Logs) are added in Milestone 2.
+model PlatformSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
