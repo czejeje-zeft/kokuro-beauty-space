@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ShieldCheck } from "lucide-react";
+import { LogoutButton } from "@/components/auth/LogoutButton";
+import { getCurrentUser, getDefaultPortalPath } from "@/lib/auth";
 
 const navItems = [
   { href: "/#specialties", label: "Beauty Categories" },
@@ -9,7 +11,24 @@ const navItems = [
   { href: "/#roles", label: "For Therapists" },
 ];
 
-export function SiteHeader() {
+function getPortalLabel(role: string): string {
+  switch (role) {
+    case "SUPER_ADMIN":
+      return "Super Admin";
+    case "OPS_ADMIN":
+      return "Ops Console";
+    case "FINANCE_ADMIN":
+      return "Finance Console";
+    case "THERAPIST":
+      return "Therapist Studio";
+    default:
+      return "My Dashboard";
+  }
+}
+
+export async function SiteHeader() {
+  const user = await getCurrentUser();
+
   return (
     <header className="sticky top-0 z-40 border-b border-border-soft bg-surface/90 backdrop-blur-md">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -50,18 +69,40 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <span className="hidden items-center gap-1.5 rounded-full bg-teal-soft px-3 py-1.5 text-xs font-medium text-ink lg:inline-flex">
-            <ShieldCheck className="h-3.5 w-3.5 text-teal" />
-            100% Home-Service Platform
-          </span>
-          <Link
-            id="nav-cta-explore"
-            href="/#specialties"
-            className="kokuro-btn-primary rounded-full px-5 py-2.5 text-sm font-medium"
-          >
-            Explore Services
-          </Link>
+        <div className="flex items-center gap-2.5 sm:gap-3">
+          {user ? (
+            <>
+              <span className="hidden items-center gap-1.5 rounded-full bg-teal-soft px-3 py-1.5 text-xs font-medium text-ink lg:inline-flex">
+                <ShieldCheck className="h-3.5 w-3.5 text-teal" />
+                {user.fullName}
+              </span>
+              <Link
+                id="nav-portal-link"
+                href={getDefaultPortalPath(user.role)}
+                className="kokuro-btn-primary rounded-full px-4 py-2 text-xs font-semibold sm:px-5 sm:py-2.5 sm:text-sm"
+              >
+                {getPortalLabel(user.role)}
+              </Link>
+              <LogoutButton />
+            </>
+          ) : (
+            <>
+              <Link
+                id="nav-signin-link"
+                href="/auth/login"
+                className="rounded-full px-4 py-2 text-sm font-semibold text-ink-secondary transition-colors hover:bg-surface-soft hover:text-ink"
+              >
+                Sign In
+              </Link>
+              <Link
+                id="nav-signup-link"
+                href="/auth/register"
+                className="kokuro-btn-primary rounded-full px-5 py-2.5 text-sm font-semibold"
+              >
+                Get Started
+              </Link>
+            </>
+          )}
         </div>
       </div>
     </header>

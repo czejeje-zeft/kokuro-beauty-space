@@ -18,7 +18,7 @@
   - Run migrations / `db push` and build deterministic multi-role seed dataset
   - Add schema & data integrity verification tests
 
-- [ ] **M3 — Auth, RBAC, Security Hardening & Audit Logging**
+- [x] **M3 — Auth, RBAC, Security Hardening & Audit Logging**
   - Customer & Therapist registration, login, logout, HTTP-only secure sessions
   - Server-side RBAC & resource-ownership guards (IDOR prevention)
   - Zod validation schemas, rate limiting, Next.js `proxy.ts` security headers/protection, AuditLog service
