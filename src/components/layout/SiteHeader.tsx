@@ -5,10 +5,10 @@ import { LogoutButton } from "@/components/auth/LogoutButton";
 import { getCurrentUser, getDefaultPortalPath } from "@/lib/auth";
 
 const navItems = [
-  { href: "/#specialties", label: "Beauty Categories" },
+  { href: "/explore", label: "Explore Services" },
+  { href: "/therapists", label: "Verified Therapists" },
   { href: "/#how-it-works", label: "How It Works" },
   { href: "/#safety", label: "Home-Visit Safety" },
-  { href: "/#roles", label: "For Therapists" },
 ];
 
 function getPortalLabel(role: string): string {

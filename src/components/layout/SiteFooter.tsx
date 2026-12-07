@@ -38,13 +38,13 @@ export function SiteFooter() {
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm text-ink-muted">
               <li>
-                <Link href="/#specialties" className="hover:text-ink">
-                  All Beauty Categories
+                <Link href="/explore" className="hover:text-ink">
+                  Explore All Services
                 </Link>
               </li>
               <li>
-                <Link href="/#how-it-works" className="hover:text-ink">
-                  Consult &amp; Book Flow
+                <Link href="/therapists" className="hover:text-ink">
+                  Verified Therapists
                 </Link>
               </li>
               <li>
@@ -53,7 +53,7 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/#roles" className="hover:text-ink">
+                <Link href="/auth/register" className="hover:text-ink">
                   Partner as a Therapist
                 </Link>
               </li>

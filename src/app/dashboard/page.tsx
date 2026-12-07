@@ -53,7 +53,7 @@ export default async function CustomerDashboardPage() {
             </p>
           </div>
           <Link
-            href="/#specialties"
+            href="/explore"
             className="kokuro-btn-primary inline-flex items-center rounded-full px-6 py-3 text-sm font-semibold"
           >
             Browse Beauty Services

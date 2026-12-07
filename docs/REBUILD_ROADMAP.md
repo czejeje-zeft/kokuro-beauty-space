@@ -24,7 +24,7 @@
   - Zod validation schemas, rate limiting, Next.js `proxy.ts` security headers/protection, AuditLog service
   - Auth & RBAC integration tests
 
-- [ ] **M4 — Public Marketplace & Multi-Therapist Discovery UI/UX**
+- [x] **M4 — Public Marketplace & Multi-Therapist Discovery UI/UX**
   - Editorial landing page backed by live database catalog
   - Multi-category beauty explorer with filters (category, service area, price, rating)
   - Service detail pages listing all qualified therapists offering that service for customer selection
