@@ -13,7 +13,7 @@
   - Add core domain definitions (RBAC roles, commission engine helpers, booking/proposal states), security headers, `/api/health`, and foundational homepage
   - Open Draft Pull Request against `main`
 
-- [ ] **M2 — Database Schema, Prisma ORM, Seed Data & Ledger Models**
+- [x] **M2 — Database Schema, Prisma ORM, Seed Data & Ledger Models**
   - Complete relational schema (Users, RBAC, Therapists, KYC documents, Categories, Services, TherapistServices, ServiceProposals, Availability, Bookings, BookingStatusEvents, Consultations, Payments, CommissionRules, LedgerEntries, PayoutRequests, Reviews, SafetyIncidents, AuditLogs, Articles)
   - Run migrations / `db push` and build deterministic multi-role seed dataset
   - Add schema & data integrity verification tests

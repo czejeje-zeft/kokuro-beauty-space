@@ -27,8 +27,20 @@ cp .env.example .env
 npm install
 npm run db:generate
 npm run db:push
+npm run db:seed
 npm run dev
 ```
+
+### Seeded Local Demo Accounts (`KokuroDemo!2026`)
+
+| Role | Email | Notes |
+| :--- | :--- | :--- |
+| `SUPER_ADMIN` | `superadmin@kokuro.id` | Service proposal approvals, commissions, governance |
+| `OPS_ADMIN` | `ops@kokuro.id` | Therapist KYC verification & safety incident desk |
+| `FINANCE_ADMIN` | `finance@kokuro.id` | Commission ledger & therapist payout approvals |
+| `THERAPIST` (Verified) | `ayumi.therapist@kokuro.id` | Nails & Lash specialist (also `clara`, `hana`, `devi`) |
+| `THERAPIST` (Pending KYC) | `rina.therapist@kokuro.id` | Pending verification applicant |
+| `CUSTOMER` | `customer@kokuro.id` | Alya Putri (also `mika.customer@kokuro.id`) |
 
 ## Verification Commands
 
