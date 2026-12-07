@@ -30,7 +30,7 @@
   - Service detail pages listing all qualified therapists offering that service for customer selection
   - Public therapist profiles with verified badges, portfolios, coverage areas, and reviews
 
-- [ ] **M5 — Consultation Chat, Home Booking, Map Picker & Payment/Commission Engine**
+- [x] **M5 — Consultation Chat, Home Booking, Map Picker & Payment/Commission Engine**
   - Pre-booking and active-booking customer–therapist consultation chat
   - Home-service booking flow with slot conflict locking and interactive Leaflet map picker
   - Privacy-by-design customer address masking until confirmed & paid

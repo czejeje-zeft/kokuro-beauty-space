@@ -2,7 +2,14 @@ import { NextRequest, NextResponse } from "next/server";
 
 const SESSION_COOKIE_NAME = "kokuro_session";
 
-const PROTECTED_PREFIXES = ["/dashboard", "/therapist", "/admin"];
+const PROTECTED_PREFIXES = [
+  "/dashboard",
+  "/therapist",
+  "/admin",
+  "/book",
+  "/bookings",
+  "/consultations",
+];
 
 /**
  * Next.js 16 Proxy layer:

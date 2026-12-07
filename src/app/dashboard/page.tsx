@@ -52,12 +52,20 @@ export default async function CustomerDashboardPage() {
               therapist consultations.
             </p>
           </div>
-          <Link
-            href="/explore"
-            className="kokuro-btn-primary inline-flex items-center rounded-full px-6 py-3 text-sm font-semibold"
-          >
-            Browse Beauty Services
-          </Link>
+          <div className="flex flex-wrap gap-2.5">
+            <Link
+              href="/consultations"
+              className="kokuro-btn-secondary inline-flex items-center rounded-full px-5 py-3 text-sm font-semibold"
+            >
+              My Consultations
+            </Link>
+            <Link
+              href="/explore"
+              className="kokuro-btn-primary inline-flex items-center rounded-full px-6 py-3 text-sm font-semibold"
+            >
+              Browse Beauty Services
+            </Link>
+          </div>
         </div>
 
         <div className="mt-8 grid gap-5 sm:grid-cols-3">
@@ -70,7 +78,10 @@ export default async function CustomerDashboardPage() {
               {bookings.length}
             </p>
           </div>
-          <div className="kokuro-card rounded-2xl p-6">
+          <Link
+            href="/consultations"
+            className="kokuro-card block rounded-2xl p-6"
+          >
             <MessageSquareHeart className="h-5 w-5 text-teal" />
             <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-ink-muted">
               Active Consultations
@@ -78,7 +89,7 @@ export default async function CustomerDashboardPage() {
             <p className="mt-1 font-display text-3xl font-semibold text-ink">
               {threadsCount}
             </p>
-          </div>
+          </Link>
           <div className="kokuro-card rounded-2xl p-6">
             <ShieldCheck className="h-5 w-5 text-teal" />
             <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-ink-muted">
@@ -102,9 +113,10 @@ export default async function CustomerDashboardPage() {
           ) : (
             <div className="mt-4 space-y-3">
               {bookings.map((booking) => (
-                <div
+                <Link
                   key={booking.id}
-                  className="flex flex-col justify-between gap-3 rounded-2xl border border-border-soft bg-surface p-5 sm:flex-row sm:items-center"
+                  href={`/bookings/${booking.id}`}
+                  className="kokuro-card flex flex-col justify-between gap-3 rounded-2xl p-5 sm:flex-row sm:items-center"
                 >
                   <div>
                     <span className="font-mono text-xs font-semibold text-azure-deep">
@@ -128,7 +140,7 @@ export default async function CustomerDashboardPage() {
                       {formatIdr(booking.grossAmountIdr)}
                     </span>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           )}
