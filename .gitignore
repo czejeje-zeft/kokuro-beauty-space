@@ -1,21 +1,46 @@
-# Laravel backend
-backend/vendor/
-backend/.env
-backend/storage/logs/*.log
-backend/storage/app/public
-backend/bootstrap/cache/*.php
-backend/node_modules/
-backend/database/kokuro.sqlite
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# React frontend
-frontend/node_modules/
-frontend/dist/
-frontend/.env
-frontend/.env.local
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# OS / Editor
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
 .DS_Store
-Thumbs.db
-.idea/
-.vscode/
-*.swp
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# local sqlite database files
+prisma/*.db
+prisma/*.db-journal
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

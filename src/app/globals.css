@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  /* Kokuro Beauty Space — Serenity Azure & Pearl Palette */
+  --kokuro-canvas: #f7fbff;
+  --kokuro-surface: #ffffff;
+  --kokuro-surface-soft: #eef6ff;
+  --kokuro-surface-tint: #e3f2fe;
+
+  --kokuro-ink: #0f2b4d;
+  --kokuro-ink-secondary: #2d5a8a;
+  --kokuro-ink-muted: #5b7fa3;
+
+  --kokuro-azure: #1a94f3;
+  --kokuro-azure-hover: #0a7adb;
+  --kokuro-azure-deep: #0b62b6;
+  --kokuro-teal: #2bb5b3;
+  --kokuro-teal-soft: #e6f8f8;
+
+  --kokuro-border: #d5e8fb;
+  --kokuro-border-strong: #b4d8f8;
+
+  /* Semantic Status Tokens */
+  --status-verified: #0f8a6c;
+  --status-verified-bg: #e7f7f2;
+  --status-pending: #b7791f;
+  --status-pending-bg: #fef7e6;
+  --status-danger: #c53030;
+  --status-danger-bg: #fdeeee;
+}
+
+@theme inline {
+  --color-canvas: var(--kokuro-canvas);
+  --color-surface: var(--kokuro-surface);
+  --color-surface-soft: var(--kokuro-surface-soft);
+  --color-surface-tint: var(--kokuro-surface-tint);
+  --color-ink: var(--kokuro-ink);
+  --color-ink-secondary: var(--kokuro-ink-secondary);
+  --color-ink-muted: var(--kokuro-ink-muted);
+  --color-azure: var(--kokuro-azure);
+  --color-azure-hover: var(--kokuro-azure-hover);
+  --color-azure-deep: var(--kokuro-azure-deep);
+  --color-teal: var(--kokuro-teal);
+  --color-teal-soft: var(--kokuro-teal-soft);
+  --color-border-soft: var(--kokuro-border);
+  --color-border-strong: var(--kokuro-border-strong);
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--kokuro-canvas);
+  color: var(--kokuro-ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.kokuro-card {
+  background-color: var(--kokuro-surface);
+  border: 1px solid var(--kokuro-border);
+  box-shadow: 0 6px 24px -8px rgba(15, 43, 77, 0.08);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease;
+}
+
+.kokuro-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px -10px rgba(15, 43, 77, 0.13);
+  border-color: var(--kokuro-border-strong);
+}
+
+.kokuro-btn-primary {
+  background-color: var(--kokuro-ink);
+  color: #ffffff;
+  transition: background-color 180ms ease, transform 160ms ease,
+    box-shadow 180ms ease;
+}
+
+.kokuro-btn-primary:hover {
+  background-color: var(--kokuro-azure-deep);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px -8px rgba(11, 98, 182, 0.45);
+}
+
+.kokuro-btn-secondary {
+  background-color: var(--kokuro-surface);
+  color: var(--kokuro-ink);
+  border: 1px solid var(--kokuro-border-strong);
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.kokuro-btn-secondary:hover {
+  background-color: var(--kokuro-surface-soft);
+  border-color: var(--kokuro-azure);
+}
+
+:focus-visible {
+  outline: 2px solid var(--kokuro-azure);
+  outline-offset: 2px;
+}
