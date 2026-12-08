@@ -43,7 +43,7 @@
   - Adopt approved catalog services & submit new service proposals for Super Admin review
   - Consultation inbox, home-visit booking lifecycle controls, earnings dashboard & payout requests
 
-- [ ] **M7 — Super Admin, Ops & Finance Control Center**
+- [x] **M7 — Super Admin, Ops & Finance Control Center**
   - Executive KPI dashboard (GMV, platform commission revenue, active therapists, bookings, open safety alerts)
   - Super Admin service proposal approval/rejection queue (auto-publishing approved services)
   - Therapist KYC review queue, global category/service & commission rate management
