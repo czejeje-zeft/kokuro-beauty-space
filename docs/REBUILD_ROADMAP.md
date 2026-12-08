@@ -37,7 +37,7 @@
   - Payment checkout, idempotent webhook handler, commission calculation & immutable ledger entries
   - 4-digit arrival verification PIN & in-visit Safety SOS reporting
 
-- [ ] **M6 — Therapist Studio Portal & Service Proposal Workflow**
+- [x] **M6 — Therapist Studio Portal & Service Proposal Workflow**
   - Therapist KYC & certification onboarding
   - Profile, portfolio, coverage area, and availability schedule management
   - Adopt approved catalog services & submit new service proposals for Super Admin review
