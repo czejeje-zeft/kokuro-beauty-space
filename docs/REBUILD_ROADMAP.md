@@ -49,7 +49,7 @@
   - Therapist KYC review queue, global category/service & commission rate management
   - Finance payout approval queue, Ops safety/dispute desk, user/role management & audit log viewer
 
-- [ ] **M8 — Full QA, Security Audit, Documentation & PR Finalization**
+- [x] **M8 — Full QA, Security Audit, Documentation & PR Finalization**
   - End-to-end verification across all 5 user levels (`CUSTOMER`, `THERAPIST`, `OPS_ADMIN`, `FINANCE_ADMIN`, `SUPER_ADMIN`)
   - Security & safety checklist audit (RBAC, IDOR, XSS/CSRF, address masking, commission math, double-booking prevention)
   - Complete `README.md`, architecture & deployment documentation
